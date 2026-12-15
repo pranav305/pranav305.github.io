@@ -131,6 +131,17 @@ dialog p{padding:10px 14px;color:var(--line);font-size:15px}
 .hero{grid-template-columns:1fr auto;gap:48px;align-items:center}
 .headshot{width:clamp(180px,24vw,280px);aspect-ratio:1/1;object-fit:cover;object-position:center 20%;border-radius:50%;border:4px solid var(--line);outline:3px solid var(--signal);outline-offset:6px}
 @media (max-width:820px){.hero{grid-template-columns:1fr;gap:28px}.headshot{order:-1;width:170px}}
+section,.case{scroll-margin-top:72px}
+.pindex{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;counter-reset:p}
+.pindex li{counter-increment:p}
+.pindex a{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;padding:14px 18px;border:1px solid var(--dim);background:rgba(6,29,84,.6);text-decoration:none}
+.pindex a::before{content:counter(p,decimal-leading-zero);grid-row:span 2;font-family:var(--display);font-weight:900;font-size:34px;color:var(--signal);line-height:1}
+.pindex .t{font-weight:600}
+.pindex .m{color:var(--dim);font-size:14px}
+.pindex a:hover{border-color:var(--signal);background:var(--bg-deep)}
+.uplink{font-size:14px;color:var(--dim);text-decoration:none;margin-left:14px}
+.uplink:hover{color:var(--ink);text-decoration:underline}
+@media (max-width:820px){.pindex{grid-template-columns:1fr}.uplink{display:block;margin:4px 0 0}}
 </style>
 </head>
 <body>
@@ -172,33 +183,34 @@ dialog p{padding:10px 14px;color:var(--line);font-size:15px}
 
   <section id="work">
     <h2>Projects</h2>
-    <p class="sub">Click any photo to enlarge.</p>
+    <p class="sub">Click any photo to enlarge, or jump straight to a project.</p>
+    <ol class="pindex"><li><a href="#drivetrain"><span class="t">Drivetrain: gearbox and knuckle</span><span class="m">UW Formula Motorsports</span></a></li><li><a href="#fsae-driver"><span class="t">UW Formula Motorsports Driver</span><span class="m">FSAE Michigan 2026</span></a></li><li><a href="#speakers"><span class="t">Custom bookshelf speakers</span><span class="m">Personal project</span></a></li><li><a href="#shop"><span class="t">Shop Master: machine rebuilds</span><span class="m">UW Prototype Shop</span></a></li><li><a href="#machining"><span class="t">Machining</span><span class="m">Husky Robotics and UW Formula Motorsports</span></a></li><li><a href="#bmw"><span class="t">1998 BMW 318ti</span><span class="m">Personal project</span></a></li><li><a href="#lemons"><span class="t">24 Hours of Lemons</span><span class="m">1993 Nissan NX 1600</span></a></li></ol>
     <div class="case" id="drivetrain">
-      <h3>Drivetrain: gearbox and knuckle</h3><p class="meta">UW Formula Motorsports</p><p class="line">The gearbox for our FSAE car: a two-stage planetary reduction in an in-hub package. I designed the knuckle that holds it together.</p>
-      <div class="gallery"><figure><img src="images/fully%20assembed%20T37%20gearbox.jpg" alt="Fully assembled T37 gearbox" loading="lazy" decoding="async"><figcaption>Fully assembled T37 gearbox</figcaption></figure><figure><img src="images/t37gearbox.jpg" alt="T37 gearbox" loading="lazy" decoding="async"><figcaption>T37 gearbox</figcaption></figure><figure><img src="images/t37gearbx2.JPG" alt="T37 gearbox, another angle" loading="lazy" decoding="async"><figcaption>T37 gearbox, another angle</figcaption></figure><figure><img src="images/knuckle-topview.jpg" alt="Knuckle, top view" loading="lazy" decoding="async"><figcaption>Knuckle, top view</figcaption></figure><figure><img src="images/knuckle-bottomview.jpg" alt="Knuckle, bottom view" loading="lazy" decoding="async"><figcaption>Knuckle, bottom view</figcaption></figure><figure><img src="images/knuckleFEM.jpg" alt="Knuckle FEA results" loading="lazy" decoding="async"><figcaption>Knuckle FEA results</figcaption></figure></div>
+      <h3>Drivetrain: gearbox and knuckle</h3><p class="meta">UW Formula Motorsports<a class="uplink" href="#work">↑ All projects</a></p><p class="line">The gearbox for our FSAE car: a two-stage planetary reduction in an in-hub package. I designed the knuckle that holds it together.</p>
+      <div class="gallery"><figure><img src="images/t37gearbox.jpg" alt="T37 In-Hub Gearbox" loading="lazy" decoding="async"><figcaption>T37 In-Hub Gearbox</figcaption></figure><figure><img src="images/knuckle-topview.jpg" alt="Knuckle, top view" loading="lazy" decoding="async"><figcaption>Knuckle, top view</figcaption></figure><figure><img src="images/knuckle-bottomview.jpg" alt="Knuckle, bottom view" loading="lazy" decoding="async"><figcaption>Knuckle, bottom view</figcaption></figure><figure><img src="images/knuckleFEM.jpg" alt="Knuckle FEA results" loading="lazy" decoding="async"><figcaption>Knuckle FEA results</figcaption></figure></div>
     </div>
     <div class="case" id="fsae-driver">
-      <h3><a href="http://uwformula.com/">UW Formula Motorsports Driver</a></h3><p class="meta">FSAE Michigan 2026</p><p class="line">One of four team drivers, competing in AutoX and Skidpad. Took 2nd place in Skidpad at FSAE Michigan 2026.</p>
-      <div class="gallery"><figure><img src="images/skidpad2.JPG" alt="Driving T37 to 2nd place in Skidpad at FSAE Michigan 2026" loading="lazy" decoding="async"><figcaption>Driving T37 to 2nd place in Skidpad at FSAE Michigan 2026</figcaption></figure><figure><img src="images/drivingskidpad.jpg" alt="Driving T37 in Skidpad at FSAE Michigan 2026" loading="lazy" decoding="async"><figcaption>Driving T37 in Skidpad at FSAE Michigan 2026</figcaption></figure><figure><img src="images/t37.png" alt="T37" loading="lazy" decoding="async"><figcaption>T37</figcaption></figure><figure><img src="images/pjint37.jpg" alt="With T37" loading="lazy" decoding="async"><figcaption>With T37</figcaption></figure><figure><img src="images/pjint372.jpg" alt="With T37, another angle" loading="lazy" decoding="async"><figcaption>With T37, another angle</figcaption></figure></div>
+      <h3><a href="http://uwformula.com/">UW Formula Motorsports Driver</a></h3><p class="meta">FSAE Michigan 2026<a class="uplink" href="#work">↑ All projects</a></p><p class="line">One of four team drivers, competing in AutoX and Skidpad. Took 2nd place in Skidpad at FSAE Michigan 2026.</p>
+      <div class="gallery"><figure><img src="images/skidpad2.JPG" alt="2nd place in Skidpad at FSAE Michigan 2026" loading="lazy" decoding="async"><figcaption>2nd place in Skidpad at FSAE Michigan 2026</figcaption></figure><figure><img src="images/drivingskidpad.jpg" alt="Driving T37 in Skidpad at FSAE Michigan 2026" loading="lazy" decoding="async"><figcaption>Driving T37 in Skidpad at FSAE Michigan 2026</figcaption></figure><figure><img src="images/t37.png" alt="T37" loading="lazy" decoding="async"><figcaption>T37</figcaption></figure></div>
     </div>
     <div class="case" id="speakers">
-      <h3>Custom bookshelf speakers</h3><p class="meta">Personal project</p><p class="line">Modeled, designed, printed, painted and tuned myself.</p>
+      <h3>Custom bookshelf speakers</h3><p class="meta">Personal project<a class="uplink" href="#work">↑ All projects</a></p><p class="line">Modeled, designed, printed, painted and tuned myself.</p>
       <div class="gallery"><figure><img src="images/speakerxsection.jpg" alt="1. Cross-section CAD" loading="lazy" decoding="async"><figcaption>1. Cross-section CAD</figcaption></figure><figure><img src="images/wipspeaker.jpg" alt="2. Work in progress" loading="lazy" decoding="async"><figcaption>2. Work in progress</figcaption></figure><figure><img src="images/speakerspainted.jpg" alt="3. Priming and painting" loading="lazy" decoding="async"><figcaption>3. Priming and painting</figcaption></figure><figure><img src="images/debuggingspeaker.jpg" alt="4. Debugging" loading="lazy" decoding="async"><figcaption>4. Debugging</figcaption></figure><figure><img src="images/finalspeaker.jpg" alt="5. Final speaker" loading="lazy" decoding="async"><figcaption>5. Final speaker</figcaption></figure></div>
     </div>
     <div class="case" id="shop">
-      <h3>Shop Master: machine rebuilds</h3><p class="meta">UW Prototype Shop</p><p class="line">Keeping the shop’s machines running, and building tooling for them.</p>
+      <h3>Shop Master: machine rebuilds</h3><p class="meta">UW Prototype Shop<a class="uplink" href="#work">↑ All projects</a></p><p class="line">Keeping the shop’s machines running, and building tooling for them.</p>
       <div class="gallery"><figure><img src="images/rebuildingchuck.jpg" alt="Rebuilding a 3-jaw chuck" loading="lazy" decoding="async"><figcaption>Rebuilding a 3-jaw chuck</figcaption></figure><figure><img src="images/bridgeportheaddisassembly.jpg" alt="Bridgeport head, disassembled" loading="lazy" decoding="async"><figcaption>Bridgeport head, disassembled</figcaption></figure><figure><img src="images/rigidtoolpost.jpg" alt="High-rigidity lathe tool post" loading="lazy" decoding="async"><figcaption>High-rigidity lathe tool post</figcaption></figure></div>
     </div>
     <div class="case" id="machining">
-      <h3>Machining</h3><p class="meta">Husky Robotics and UW Formula Motorsports</p><p class="line">I machine for Formula too, but these photos are from my Husky Robotics days: precision parts for competition robots.</p>
+      <h3>Machining</h3><p class="meta">Husky Robotics and UW Formula Motorsports<a class="uplink" href="#work">↑ All projects</a></p><p class="line">I machine for Formula too, but these photos are from my Husky Robotics days: precision parts for competition robots.</p>
       <div class="gallery"><figure><img src="images/miscroboticsmachining.jpg" alt="Machining robot parts for Husky Robotics" loading="lazy" decoding="async"><figcaption>Machining robot parts for Husky Robotics</figcaption></figure><figure><img src="images/miscroboticsmachining2.jpg" alt="More Husky Robotics machining" loading="lazy" decoding="async"><figcaption>More Husky Robotics machining</figcaption></figure></div>
     </div>
     <div class="case" id="bmw">
-      <h3>1998 BMW 318ti</h3><p class="meta">Personal project</p><p class="line">Fixed the electrical, rebuilt the suspension, and take it autocrossing.</p>
+      <h3>1998 BMW 318ti</h3><p class="meta">Personal project<a class="uplink" href="#work">↑ All projects</a></p><p class="line">Fixed electrical issues, replaced suspension components, and took it autocrossing.</p>
       <div class="gallery"><figure><img src="images/bmw.jpg" alt="On track at an autocross event" loading="lazy" decoding="async"><figcaption>On track at an autocross event</figcaption></figure><figure><img src="images/bmwsus.jpg" alt="Pulling a strut" loading="lazy" decoding="async"><figcaption>Pulling a strut</figcaption></figure></div>
     </div>
     <div class="case" id="lemons">
-      <h3>24 Hours of Lemons</h3><p class="meta">1993 Nissan NX 1600</p><p class="line">An endurance race for cheap cars bought on a tiny budget and kept alive by the crew, where creativity counts as much as speed. We raced a 1993 Nissan NX 1600 and got it race-ready ourselves:</p>
+      <h3>24 Hours of Lemons</h3><p class="meta">1993 Nissan NX 1600<a class="uplink" href="#work">↑ All projects</a></p><p class="line">An endurance race for cheap cars bought on a tiny budget and kept alive by the crew, where creativity counts as much as speed. We raced a 1993 Nissan NX 1600 and got it race-ready ourselves:</p>
       <ul class="chips" style="margin-bottom:18px"><li>Replaced broken suspension</li><li>Welded in a roll cage</li><li>Installed a fire suppression system</li><li>Wired a kill switch</li><li>Installed racing seat and harnesses</li></ul>
       <div class="gallery"><figure><img src="images/lemonsontrack.jpeg" alt="The NX 1600 on track" loading="lazy" decoding="async"><figcaption>The NX 1600 on track</figcaption></figure><figure><img src="images/lemonscrew.jpeg" alt="The crew" loading="lazy" decoding="async"><figcaption>The crew</figcaption></figure><figure><img src="images/lemonscarinside.jpg" alt="Inside the car" loading="lazy" decoding="async"><figcaption>Inside the car</figcaption></figure></div>
     </div>
@@ -206,7 +218,7 @@ dialog p{padding:10px 14px;color:var(--line);font-size:15px}
 
   <section id="photography">
     <h2>Photography</h2>
-    <p class="sub">When I’m not machining or driving, I’m taking photos. Find them on Instagram as @click__factory.</p>
+    <p class="sub">When I’m not machining or driving, I’m taking photos. Find them on Instagram at @click__factory.</p>
     <a class="btn primary" href="https://www.instagram.com/click__factory/" rel="noopener">See @click__factory on Instagram</a>
     <!-- Gallery template: add photos to images/ then paste inside a <div class="gallery"> here:
     <figure><img src="images/photo1.jpg" alt="Caption" loading="lazy" decoding="async"><figcaption>Caption</figcaption></figure> -->
